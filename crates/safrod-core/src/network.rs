@@ -1,3 +1,7 @@
+// crates/safrod-core/src/network.rs
+//
+// Network module.
+
 use std::str::FromStr;
 
 use serde::{Deserialize, Serialize};
