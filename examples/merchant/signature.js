@@ -1,3 +1,9 @@
+/**
+ * examples/merchant/signature.js
+ *
+ * Signature module.
+ */
+
 'use strict';
 const crypto = require('node:crypto');
 
