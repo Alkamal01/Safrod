@@ -1,3 +1,7 @@
+// crates/safrod-api/src/routes/admin.rs
+//
+// Admin module.
+
 use axum::Router;
 use axum::body::Bytes;
 use axum::extract::{Path, State};
