@@ -28,6 +28,7 @@ function verify(secret, header, rawBody, nowSecs = Math.floor(Date.now() / 1000)
   return { ok: true };
 }
 
+/** sign - function. */
 function sign(secret, t, rawBody) {
   const mac = crypto.createHmac('sha256', secret).update(`${t}.`).update(rawBody).digest('hex');
   return `t=${t},v1=${mac}`;
