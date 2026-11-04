@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/projects.rs
+//
+// Projects module.
+
 use safrod_core::apikey::GeneratedKey;
 use safrod_core::ids::{ApiKeyId, ProjectId};
 
