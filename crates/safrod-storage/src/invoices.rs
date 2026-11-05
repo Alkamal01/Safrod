@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/invoices.rs
+//
+// Invoices module.
+
 use chrono::{DateTime, Utc};
 use safrod_core::ids::InvoiceId;
 use safrod_core::state::InvoiceStatus;
