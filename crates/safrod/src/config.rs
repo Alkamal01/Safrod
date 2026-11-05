@@ -1,3 +1,7 @@
+// crates/safrod/src/config.rs
+//
+// Configuration module.
+
 use std::net::SocketAddr;
 use std::path::PathBuf;
 use std::str::FromStr;
