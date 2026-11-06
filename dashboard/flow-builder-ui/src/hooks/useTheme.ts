@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/hooks/useTheme.ts
+ *
+ * Use theme module.
+ */
+
 'use client';
 
 import { useState, useCallback, useEffect, useRef } from 'react';
