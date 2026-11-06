@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/dev-native.sh
+#
+# Dev native module.
+
 # Runs the whole regtest environment without Docker: bitcoind, two Safrod
 # nodes (merchant and payer) and the example merchant app.
 #
