@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/events.rs
+//
+// Events module.
+
 use chrono::{DateTime, Utc};
 use safrod_core::ids::EventId;
 use serde_json::Value;
