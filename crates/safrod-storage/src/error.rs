@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/error.rs
+//
+// Route error boundary.
+
 use thiserror::Error;
 
 #[derive(Debug, Error)]
