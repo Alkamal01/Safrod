@@ -1,3 +1,7 @@
+// crates/safrod-api/src/auth.rs
+//
+// Authentication module.
+
 use axum::http::HeaderMap;
 use safrod_core::apikey::{self, Scope};
 use safrod_storage::models::AuthContext;
