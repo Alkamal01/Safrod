@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/CurrencyPicker/CurrencyPicker.tsx
+ *
+ * Currency picker module.
+ */
+
 'use client';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
