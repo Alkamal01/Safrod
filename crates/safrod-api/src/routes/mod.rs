@@ -1,3 +1,7 @@
+// crates/safrod-api/src/routes/mod.rs
+//
+// Crate entry point.
+
 pub mod account;
 pub mod admin;
 pub mod bitcoin;
