@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/InputCard/InputCard.tsx
+ *
+ * Input card module.
+ */
+
 'use client';
 
 import { useState, useRef, useCallback, useEffect } from 'react';
