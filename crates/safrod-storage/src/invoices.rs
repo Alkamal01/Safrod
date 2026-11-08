@@ -11,6 +11,7 @@ use crate::events::{claim_node_event, emit};
 use crate::models::InvoiceRecord;
 use crate::{Db, StorageError, to_i64};
 
+// NewInvoice - struct.
 pub struct NewInvoice {
     pub id: InvoiceId,
     pub project_id: String,
