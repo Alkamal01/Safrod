@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/Header/Header.tsx
+ *
+ * Header module.
+ */
+
 import styles from './Header.module.scss';
 
 export function Header() {
