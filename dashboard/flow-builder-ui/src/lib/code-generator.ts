@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/lib/code-generator.ts
+ *
+ * Code generator module.
+ */
+
 export interface ExamplePerson {
   fullName: string;
   nationality: string;
