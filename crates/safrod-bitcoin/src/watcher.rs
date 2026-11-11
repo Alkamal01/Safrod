@@ -1,3 +1,7 @@
+// crates/safrod-bitcoin/src/watcher.rs
+//
+// Watcher module.
+
 use std::collections::HashMap;
 use std::time::Duration;
 
