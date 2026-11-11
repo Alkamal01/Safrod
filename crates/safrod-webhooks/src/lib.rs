@@ -1,3 +1,7 @@
+// crates/safrod-webhooks/src/lib.rs
+//
+// Crate entry point.
+
 pub mod deliver;
 pub mod url_guard;
 
