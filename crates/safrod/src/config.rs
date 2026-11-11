@@ -46,6 +46,7 @@ pub struct Config {
     pub ldk_alias: String,
 }
 
+// parse - function.
 fn parse<T: FromStr>(
     get: &dyn Fn(&str) -> Option<String>,
     name: &'static str,
