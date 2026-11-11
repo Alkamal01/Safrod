@@ -1,3 +1,7 @@
+// crates/safrod/src/main.rs
+//
+// Application entry point.
+
 mod config;
 mod tasks;
 
