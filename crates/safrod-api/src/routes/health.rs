@@ -1,3 +1,7 @@
+// crates/safrod-api/src/routes/health.rs
+//
+// Health module.
+
 use axum::Json;
 use axum::Router;
 use axum::extract::State;
