@@ -1,3 +1,7 @@
+// crates/safrod-lightning/src/ldk.rs
+//
+// Ldk module.
+
 use std::path::PathBuf;
 use std::str::FromStr;
 use std::sync::Arc;
