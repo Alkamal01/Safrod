@@ -5,6 +5,7 @@
 
 @use '@lightsparkdev/origin/tokens/text-styles' as *;
 
+/* Styles for .panel. */
 .panel {
   background: var(--surface-primary);
   border-top: var(--stroke-xs) solid var(--border-tertiary);
