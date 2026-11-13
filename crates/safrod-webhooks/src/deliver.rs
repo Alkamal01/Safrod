@@ -40,6 +40,7 @@ impl Default for DeliveryConfig {
     }
 }
 
+// Worker - struct.
 pub struct Worker {
     db: Db,
     config: DeliveryConfig,
