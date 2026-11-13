@@ -1,3 +1,7 @@
+// crates/safrod-api/src/routes/lightning.rs
+//
+// Lightning module.
+
 use axum::Router;
 use axum::body::Bytes;
 use axum::extract::rejection::QueryRejection;
