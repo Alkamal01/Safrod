@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/demo-recovery.sh
+#
+# Demo recovery module.
+
 # Restart recovery: the merchant node is killed after issuing an invoice. After
 # it restarts, the invoice is still known, the channel reconnects, and a payment
 # made after the restart is recorded exactly once.
