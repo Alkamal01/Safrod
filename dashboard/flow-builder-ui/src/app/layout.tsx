@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/app/layout.tsx
+ *
+ * Layout wrapper for nested routes.
+ */
+
 import type { Metadata } from 'next';
 import './globals.scss';
 
