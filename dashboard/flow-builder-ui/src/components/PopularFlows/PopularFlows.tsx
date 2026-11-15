@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/PopularFlows/PopularFlows.tsx
+ *
+ * Popular flows module.
+ */
+
 'use client';
 
 import { useState } from 'react';
