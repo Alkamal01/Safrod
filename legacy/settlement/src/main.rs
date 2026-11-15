@@ -1,3 +1,7 @@
+// legacy/settlement/src/main.rs
+//
+// Application entry point.
+
 use std::path::PathBuf;
 use std::sync::Arc;
 
