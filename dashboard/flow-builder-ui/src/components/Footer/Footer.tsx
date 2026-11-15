@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/Footer/Footer.tsx
+ *
+ * Footer module.
+ */
+
 'use client';
 
 import type { ThemePref } from '@/hooks/useTheme';
