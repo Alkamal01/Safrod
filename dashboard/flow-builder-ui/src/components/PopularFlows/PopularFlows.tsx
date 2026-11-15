@@ -13,6 +13,7 @@ import { ChevronDown } from 'lucide-react';
 import styles from './PopularFlows.module.scss';
 import clsx from 'clsx';
 
+/** PopularFlowsProps - interface. */
 interface PopularFlowsProps {
   onSelect: (sendCode: string, receiveCode: string) => void;
 }
