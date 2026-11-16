@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/lib.rs
+//
+// Crate entry point.
+
 pub mod error;
 pub mod events;
 pub mod invoices;
