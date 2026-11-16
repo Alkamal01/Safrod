@@ -33,6 +33,7 @@ async fn main() {
     }
 }
 
+// run - function.
 async fn run() -> Result<(), Box<dyn std::error::Error>> {
     let config = Config::from_env()?;
     info!(network = config.network.as_str(), bind = %config.bind, "starting safrod");
