@@ -1,3 +1,7 @@
+// crates/safrod-api/src/routes/account.rs
+//
+// Account module.
+
 use axum::Router;
 use axum::extract::rejection::QueryRejection;
 use axum::extract::{Path, Query, State};
