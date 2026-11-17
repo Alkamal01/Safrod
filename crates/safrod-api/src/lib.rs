@@ -23,6 +23,7 @@ use tracing::info;
 
 use crate::error::REQUEST_ID;
 
+// ApiConfig - struct.
 pub struct ApiConfig {
     pub network: Network,
     /// `None` disables the admin API entirely.
