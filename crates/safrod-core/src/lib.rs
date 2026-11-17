@@ -1,3 +1,7 @@
+// crates/safrod-core/src/lib.rs
+//
+// Crate entry point.
+
 pub mod apikey;
 pub mod error;
 pub mod ids;
