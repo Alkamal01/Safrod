@@ -6,6 +6,7 @@
 
 import styles from './Header.module.scss';
 
+/** Header - React component. */
 export function Header() {
   return (
     <div className={styles.section}>
