@@ -8,6 +8,7 @@
 
 import { useState, useCallback, useEffect, useRef } from 'react';
 
+/** Theme - type alias. */
 export type Theme = 'light' | 'dark';
 /** The selected theme preference. `system` follows the OS preference. */
 export type ThemePref = 'system' | Theme;
