@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/data/crypto.ts
+ *
+ * Crypto module.
+ */
+
 export interface CryptoAccountType { type: string; label: string; network: string }
 export interface ExamplePerson { fullName: string; nationality: string }
 export interface CryptoAsset { symbol: string; name: string; accountTypes: CryptoAccountType[]; examplePerson: ExamplePerson }
