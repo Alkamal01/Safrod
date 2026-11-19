@@ -1,3 +1,7 @@
+// crates/safrod-api/src/error.rs
+//
+// Route error boundary.
+
 use axum::Json;
 use axum::http::StatusCode;
 use axum::response::{IntoResponse, Response};
