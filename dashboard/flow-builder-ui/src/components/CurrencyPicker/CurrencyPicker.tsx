@@ -15,6 +15,7 @@ import { currencies } from '@/data/currencies';
 import type { CurrencySelection } from '@/lib/code-generator';
 import styles from './CurrencyPicker.module.scss';
 
+/** CurrencyPickerProps - interface. */
 interface CurrencyPickerProps {
   open: boolean;
   target: 'send' | 'receive' | null;
