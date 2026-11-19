@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   icons: { icon: '/safrod-mark.svg' },
 };
 
+/** RootLayout - React component. */
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
