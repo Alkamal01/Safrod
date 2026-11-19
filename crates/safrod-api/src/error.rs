@@ -14,6 +14,7 @@ tokio::task_local! {
     pub static REQUEST_ID: String;
 }
 
+// current_request_id - function.
 pub fn current_request_id() -> String {
     REQUEST_ID
         .try_with(|id| id.clone())
