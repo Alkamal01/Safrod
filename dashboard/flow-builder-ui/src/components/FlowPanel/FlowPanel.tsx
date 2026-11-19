@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/FlowPanel/FlowPanel.tsx
+ *
+ * Flow panel module.
+ */
+
 'use client';
 
 import { useMemo, useRef, useCallback, useState, useEffect, createContext, useContext } from 'react';
