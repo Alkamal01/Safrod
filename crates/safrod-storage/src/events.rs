@@ -122,6 +122,7 @@ impl Db {
     }
 }
 
+// event_envelope - function.
 pub fn event_envelope(
     id: &str,
     kind: &str,
