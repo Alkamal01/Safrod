@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/setup.sh
+#
+# Setup module.
+
 # Prepares a fresh regtest environment: projects and keys, a funded payer
 # node, an open channel from the payer to the merchant node, and a webhook
 # endpoint pointing at the example merchant app. Safe to run repeatedly.
