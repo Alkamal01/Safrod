@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/lib.sh
+#
+# Module entry point.
+
 # Shared helpers for the regtest setup and demo scripts. Source, don't run.
 set -euo pipefail
 
