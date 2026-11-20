@@ -11,6 +11,7 @@ import { Sun, Moon, Monitor, CodeXml } from 'lucide-react';
 import styles from './Footer.module.scss';
 import clsx from 'clsx';
 
+/** FooterProps - interface. */
 interface FooterProps {
   pref: ThemePref;
   setPref: (preference: ThemePref) => void;
