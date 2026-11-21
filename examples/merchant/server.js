@@ -1,3 +1,9 @@
+/**
+ * examples/merchant/server.js
+ *
+ * Server module.
+ */
+
 'use strict';
 const http = require('node:http');
 const fs = require('node:fs');
