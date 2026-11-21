@@ -1,3 +1,7 @@
+// legacy/settlement/src/lib.rs
+//
+// Crate entry point.
+
 pub mod adapter;
 pub mod adapters;
 pub mod api;
