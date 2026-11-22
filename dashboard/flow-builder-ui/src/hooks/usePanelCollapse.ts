@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/hooks/usePanelCollapse.ts
+ *
+ * Use panel collapse module.
+ */
+
 'use client';
 
 import { useState, useCallback } from 'react';
