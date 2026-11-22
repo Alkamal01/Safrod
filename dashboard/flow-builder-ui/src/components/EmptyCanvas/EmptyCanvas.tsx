@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/EmptyCanvas/EmptyCanvas.tsx
+ *
+ * Empty canvas module.
+ */
+
 import styles from './EmptyCanvas.module.scss';
 
 export function EmptyCanvas() {
