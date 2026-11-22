@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/next.config.mjs
+ *
+ * Next config module.
+ */
+
 import * as sass from 'sass';
 import path from 'path';
 import { fileURLToPath } from 'url';
