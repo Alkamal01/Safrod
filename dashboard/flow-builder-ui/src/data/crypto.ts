@@ -5,6 +5,7 @@
  */
 
 export interface CryptoAccountType { type: string; label: string; network: string }
+/** ExamplePerson - interface. */
 export interface ExamplePerson { fullName: string; nationality: string }
 export interface CryptoAsset { symbol: string; name: string; accountTypes: CryptoAccountType[]; examplePerson: ExamplePerson }
 
