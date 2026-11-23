@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/models.rs
+//
+// Data models.
+
 use chrono::{DateTime, Utc};
 use serde::Serialize;
 use sqlx::FromRow;
