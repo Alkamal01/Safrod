@@ -26,6 +26,7 @@ use crate::engine::{self, SendRequest, blocking};
 use crate::error::ApiError;
 use crate::json::{self, Page};
 
+// MAX_INVOICE_EXPIRY_SECS - constant.
 const MAX_INVOICE_EXPIRY_SECS: u32 = 7 * 24 * 3600;
 const MAX_DESCRIPTION_BYTES: usize = 639;
 
