@@ -11,6 +11,7 @@ use crate::events::emit;
 use crate::models::{PayoutRecord, QuoteRecord};
 use crate::{Db, StorageError, to_i64};
 
+// NewQuote - struct.
 pub struct NewQuote {
     pub project_id: String,
     pub source_currency: String,
