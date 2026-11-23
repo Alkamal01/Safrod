@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/demo-lightning.sh
+#
+# Demo lightning module.
+
 # Demo 1, real Lightning: merchant invoice -> second node pays -> payment event
 # -> database update -> signed webhook -> merchant app shows paid.
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
