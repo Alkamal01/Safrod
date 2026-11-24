@@ -20,6 +20,7 @@ use crate::engine::blocking;
 use crate::error::ApiError;
 use crate::json;
 
+// routes - function.
 pub fn routes() -> Router<AppState> {
     Router::new()
         .route("/v1/project", get(project))
