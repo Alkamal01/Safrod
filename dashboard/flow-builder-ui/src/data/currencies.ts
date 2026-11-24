@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/data/currencies.ts
+ *
+ * Currencies module.
+ */
+
 export interface ExamplePerson { fullName: string; nationality: string }
 export interface FiatCurrency {
   code: string;
