@@ -21,6 +21,7 @@ const orders = new Map();
 const seenEvents = new Set();
 const webhookLog = [];
 
+/** config - function. */
 function config() {
   try {
     return JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
