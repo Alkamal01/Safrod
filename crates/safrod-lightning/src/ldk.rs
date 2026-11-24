@@ -21,6 +21,7 @@ use crate::{
     NodeEvent, NodeInfo, NodePayment, NodePaymentStatus, ParsedInvoice,
 };
 
+// LdkConfig - struct.
 pub struct LdkConfig {
     pub network: Network,
     pub storage_dir: PathBuf,
