@@ -25,6 +25,7 @@ BCLI="$BIN/bitcoin-cli -regtest -datadir=$N/bitcoin -rpcuser=$RPC_USER -rpcpassw
 
 [ -x "$BIN/bitcoind" ] || { echo "bitcoind not found; set BITCOIN_BIN" >&2; exit 1; }
 
+# start_node - shell function.
 start_node() { # <name> <api-port> <p2p-port> <alias>
   local name="$1" api="$2" p2p="$3" alias="$4"
   mkdir -p "$N/$name"
