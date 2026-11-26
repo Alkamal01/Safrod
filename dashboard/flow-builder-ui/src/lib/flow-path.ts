@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/lib/flow-path.ts
+ *
+ * Flow path module.
+ */
+
 import type { CurrencySelection } from './code-generator';
 
 export type ActionColor = 'fiat' | 'btc' | 'stable';
