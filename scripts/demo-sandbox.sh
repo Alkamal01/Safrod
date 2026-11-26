@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/demo-sandbox.sh
+#
+# Demo sandbox module.
+
 # Demo 3, integration sandbox. THE FIAT SIDE IS SIMULATED: no NGN or KES moves.
 # The Bitcoin leg is real regtest Lightning, and is released only after the
 # simulated destination payout is confirmed.
