@@ -6,6 +6,7 @@
 
 import type { CurrencySelection } from './code-generator';
 
+/** ActionColor - type alias. */
 export type ActionColor = 'fiat' | 'btc' | 'stable';
 
 export interface ActionCard {
