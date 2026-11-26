@@ -9,6 +9,7 @@ use axum::routing::get;
 
 use crate::AppState;
 
+// OPENAPI - constant.
 const OPENAPI: &str = include_str!("../../openapi.json");
 
 pub fn routes() -> Router<AppState> {
