@@ -1,3 +1,7 @@
+// crates/safrod-bitcoin/src/rpc.rs
+//
+// Rpc module.
+
 use std::time::Duration;
 
 use serde::Deserialize;
