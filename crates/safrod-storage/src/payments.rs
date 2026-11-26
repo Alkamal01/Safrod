@@ -1,3 +1,7 @@
+// crates/safrod-storage/src/payments.rs
+//
+// Payments module.
+
 use safrod_core::ids::PaymentId;
 use safrod_core::state::PaymentStatus;
 use serde_json::{Value, json};
