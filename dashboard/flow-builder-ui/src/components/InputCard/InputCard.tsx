@@ -26,6 +26,7 @@ const REGION_SHORT: Record<string, string> = {
   COP: 'CO', EGP: 'EG', GTQ: 'GT', HTG: 'HT', JMD: 'JM', PKR: 'PK',
 };
 
+/** InputCardProps - interface. */
 interface InputCardProps {
   label: 'Source' | 'Destination';
   selection: CurrencySelection | null;
