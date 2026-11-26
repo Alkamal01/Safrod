@@ -14,6 +14,7 @@ use serde_json::json;
 use crate::AppState;
 use crate::engine::blocking;
 
+// routes - function.
 pub fn routes() -> Router<AppState> {
     Router::new()
         .route("/healthz", get(healthz))
