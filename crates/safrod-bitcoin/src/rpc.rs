@@ -267,6 +267,7 @@ pub fn btc_to_sats(text: &str) -> Result<u64, RpcError> {
         .ok_or_else(bad)
 }
 
+// truncate - function.
 fn truncate(text: &str) -> String {
     text.chars().take(120).collect()
 }
