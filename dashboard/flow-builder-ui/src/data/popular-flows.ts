@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/data/popular-flows.ts
+ *
+ * Popular flows module.
+ */
+
 export interface PopularFlow { label: string; sendCode: string; receiveCode: string }
 
 export const popularFlows: PopularFlow[] = [
