@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/components/CodePanel/CodePanel.tsx
+ *
+ * Code panel module.
+ */
+
 'use client';
 
 import { useMemo, useState, useCallback } from 'react';
