@@ -19,6 +19,7 @@ import {
 import { Terminal, Copy } from 'lucide-react';
 import styles from './CodePanel.module.scss';
 
+/** CodePanelProps - interface. */
 interface CodePanelProps {
   send: CurrencySelection;
   receive: CurrencySelection;
