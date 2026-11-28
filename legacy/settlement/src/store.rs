@@ -82,6 +82,7 @@ impl FileSettlementStore {
     }
 }
 
+// SettlementStore - trait.
 pub trait SettlementStore: Send + Sync {
     fn put(&self, record: SettlementRecord);
     fn get(&self, id: SettlementId) -> Option<SettlementRecord>;
