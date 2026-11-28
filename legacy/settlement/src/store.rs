@@ -1,3 +1,7 @@
+// legacy/settlement/src/store.rs
+//
+// Store module.
+
 use std::collections::HashMap;
 use std::fs::{File, OpenOptions};
 use std::io::Write;
