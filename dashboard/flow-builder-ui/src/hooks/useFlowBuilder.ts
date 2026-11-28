@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/hooks/useFlowBuilder.ts
+ *
+ * Use flow builder module.
+ */
+
 import { useCallback, useMemo, useReducer } from 'react';
 import { currencies } from '@/data/currencies';
 import { cryptoAssets, type CryptoAccountType } from '@/data/crypto';
