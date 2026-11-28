@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/demo.sh
+#
+# Demo module.
+
 # Runs the three demos in order. Usage: scripts/demo.sh [lightning|onchain|sandbox|recovery|all]
 cd "$(dirname "${BASH_SOURCE[0]}")"
 case "${1:-all}" in
