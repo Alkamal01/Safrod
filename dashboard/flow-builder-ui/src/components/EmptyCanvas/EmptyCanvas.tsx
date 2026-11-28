@@ -6,6 +6,7 @@
 
 import styles from './EmptyCanvas.module.scss';
 
+/** EmptyCanvas - React component. */
 export function EmptyCanvas() {
   return (
     <div className={styles.canvas}>
