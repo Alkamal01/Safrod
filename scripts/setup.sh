@@ -15,6 +15,7 @@ wait_for "payer node" 120 ready "$PAYER_API"
 note "both Safrod nodes are ready (network: regtest)"
 
 say "Projects and API keys"
+# valid_key - shell function.
 valid_key() { [ "$(curl -s -o /dev/null -w '%{http_code}' "$1/v1/project" -H "authorization: Bearer $2")" = "200" ]; }
 KA="" KB=""
 [ -f "$KEYS_FILE" ] && source "$KEYS_FILE"
