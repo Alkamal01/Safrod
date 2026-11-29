@@ -10,6 +10,7 @@ use crate::events::{claim_node_event, emit};
 use crate::models::PaymentRecord;
 use crate::{Db, StorageError, to_i64};
 
+// NewPayment - struct.
 pub struct NewPayment {
     pub id: PaymentId,
     pub project_id: String,
