@@ -1,3 +1,7 @@
+// crates/safrod-bitcoin/src/lib.rs
+//
+// Crate entry point.
+
 pub mod rpc;
 pub mod watcher;
 
