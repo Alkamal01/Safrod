@@ -21,6 +21,7 @@ import { SquareArrowRight, ChevronUp } from 'lucide-react';
 import styles from './FlowPanel.module.scss';
 import clsx from 'clsx';
 
+/** FlowPanelProps - interface. */
 interface FlowPanelProps {
   send: CurrencySelection;
   receive: CurrencySelection;
