@@ -11,6 +11,7 @@ import type { CurrencySelection } from '@/lib/code-generator';
 
 export type { CurrencySelection };
 
+/** FlowBuilderState - interface. */
 interface FlowBuilderState {
   send: CurrencySelection | null;
   receive: CurrencySelection | null;
