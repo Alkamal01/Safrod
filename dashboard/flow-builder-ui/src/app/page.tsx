@@ -21,6 +21,7 @@ import { Footer } from '@/components/Footer/Footer';
 import { ArrowRight } from 'lucide-react';
 import styles from './page.module.scss';
 
+/** Home - React component. */
 export default function Home() {
   const builder = useFlowBuilder();
   const { theme, pref, setPref } = useTheme();
