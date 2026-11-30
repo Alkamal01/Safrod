@@ -9,6 +9,7 @@ export interface ExamplePerson {
   nationality: string;
 }
 
+/** CurrencySelection - interface. */
 export interface CurrencySelection {
   code: string;
   type: 'fiat' | 'crypto';
