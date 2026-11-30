@@ -10,6 +10,7 @@ use crate::events::emit;
 use crate::models::{AddressRecord, OnchainTransactionRecord};
 use crate::{Db, StorageError, to_i64};
 
+// transaction_event_data - function.
 pub fn transaction_event_data(tx: &OnchainTransactionRecord, address: &str) -> Value {
     json!({
         "transaction_id": tx.id,
