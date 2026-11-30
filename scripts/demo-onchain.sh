@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/demo-onchain.sh
+#
+# Demo onchain module.
+
 # Demo 2, on-chain: merchant address -> test wallet pays -> blocks are mined
 # -> confirmations update -> events and webhooks.
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
