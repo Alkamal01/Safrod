@@ -5,6 +5,7 @@
  */
 
 export interface ExamplePerson { fullName: string; nationality: string }
+/** FiatCurrency - interface. */
 export interface FiatCurrency {
   code: string;
   name: string;
