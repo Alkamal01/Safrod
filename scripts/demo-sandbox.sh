@@ -17,6 +17,7 @@ note "Only the BTC settlement invoice is paid over real regtest Lightning."
 say "1. Fund a simulated NGN balance for the source provider (payer project)"
 api POST "$PAYER_API" /v1/sandbox/balances "$KB" '{"currency":"NGN","minor_units":5000000}' | jq -c .
 
+# scenario - shell function.
 scenario() { # scenario <name> <expected-payout-status>
   local name="$1"
   say "Scenario: $name"
