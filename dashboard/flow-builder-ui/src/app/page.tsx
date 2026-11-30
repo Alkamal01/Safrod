@@ -1,3 +1,9 @@
+/**
+ * dashboard/flow-builder-ui/src/app/page.tsx
+ *
+ * Route page module.
+ */
+
 'use client';
 
 import { useCallback } from 'react';
