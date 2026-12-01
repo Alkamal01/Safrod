@@ -48,6 +48,7 @@ pub async fn pump_node_events(
     }
 }
 
+// expire_invoices - function.
 pub async fn expire_invoices(db: Db, mut stop: watch::Receiver<bool>) {
     loop {
         match db.expire_invoices().await {
