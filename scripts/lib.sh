@@ -26,6 +26,7 @@ MERCHANT_WEBHOOK_URL="${MERCHANT_WEBHOOK_URL:-http://merchant:4000/webhook}"
 BITCOIN_CLI="${BITCOIN_CLI:-docker compose exec -T bitcoind bitcoin-cli -regtest -rpcuser=safrod -rpcpassword=${BITCOIND_RPC_PASSWORD:-safrodpass}}"
 WALLET="${WALLET:-demo}"
 
+# say - shell function.
 say()  { printf '\n\033[1m== %s\033[0m\n' "$*"; }
 note() { printf '   %s\n' "$*"; }
 die()  { printf 'error: %s\n' "$*" >&2; exit 1; }
