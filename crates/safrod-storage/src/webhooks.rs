@@ -8,6 +8,7 @@ use safrod_core::ids::WebhookEndpointId;
 use crate::models::{DeliveryRecord, DueDelivery, WebhookEndpoint};
 use crate::{Db, StorageError};
 
+// DeliveryOutcome - enum.
 pub enum DeliveryOutcome {
     Delivered {
         status: i32,
