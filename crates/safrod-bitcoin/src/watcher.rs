@@ -13,6 +13,7 @@ use tracing::{error, info};
 
 use crate::rpc::{BitcoinRpc, RpcError};
 
+// MAX_MEMPOOL_TXS - constant.
 const MAX_MEMPOOL_TXS: usize = 2_000;
 
 #[derive(Debug, thiserror::Error)]
