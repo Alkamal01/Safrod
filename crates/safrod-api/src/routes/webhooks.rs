@@ -22,6 +22,7 @@ use crate::auth::authorize;
 use crate::error::ApiError;
 use crate::json::{self, Page};
 
+// routes - function.
 pub fn routes() -> Router<AppState> {
     Router::new()
         .route(
