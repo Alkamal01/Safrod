@@ -21,6 +21,7 @@ use crate::engine::blocking;
 use crate::error::ApiError;
 use crate::json::{self, Page};
 
+// routes - function.
 pub fn routes() -> Router<AppState> {
     Router::new()
         .route("/v1/bitcoin/addresses", post(create_address))
